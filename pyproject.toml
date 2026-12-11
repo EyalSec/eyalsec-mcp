@@ -4,8 +4,8 @@ build-backend = "hatchling.build"
 
 [project]
 name = "eyalsec-mcp"
-version = "0.1.1"
-description = "MCP server for reading your EyalSec security events, machines, runs and rules from an AI assistant."
+version = "0.1.2"
+description = "MCP server for es-python, EyalSec's RASP and IAST for Python: read your security events, machines, runs and rules from an AI assistant."
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
