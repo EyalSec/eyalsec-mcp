@@ -1,3 +1,3 @@
 """EyalSec MCP server: read your EyalSec account from an AI assistant."""
 
-__version__ = "0.1.2"
+__version__ = "0.1.3"

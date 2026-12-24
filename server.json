@@ -3,7 +3,7 @@
   "name": "io.github.EyalSec/eyalsec-mcp",
   "title": "EyalSec",
   "description": "MCP server for es-python, EyalSec's RASP and IAST for Python: read security events, machines, runs.",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "websiteUrl": "https://eyalsec.com",
   "repository": {
     "url": "https://github.com/EyalSec/eyalsec-mcp",
@@ -15,7 +15,7 @@
       "registryType": "pypi",
       "registryBaseUrl": "https://pypi.org",
       "identifier": "eyalsec-mcp",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "runtimeHint": "uvx",
       "transport": {
         "type": "stdio"
