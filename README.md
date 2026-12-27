@@ -137,6 +137,10 @@ The tests run against a fake API. To also run one read-only pass against your ow
 
 Questions and bug reports are welcome in [issues](https://github.com/EyalSec/eyalsec-mcp/issues), or write to support@eyalsec.com. Please send security reports to security@eyalsec.com rather than a public issue.
 
+## Find EyalSec
+
+[Website](https://eyalsec.com) · [Python security guides](https://eyalsec.com/docs/python-security-guides) · [Live attack demo](https://vp.eyalsec.com) · [YouTube](https://www.youtube.com/@EyalSec) · [LinkedIn](https://www.linkedin.com/company/eyalsec/) · [X](https://x.com/eyalsec) · [Bluesky](https://bsky.app/profile/eyalsec.com) · [DEV](https://dev.to/eyalsec) · [Medium](https://medium.com/@eyalsec_team) · [HackerOne](https://hackerone.com/eyalsec) · [PyPI](https://pypi.org/project/es-python/)
+
 ## License
 
 MIT. See [LICENSE](LICENSE). The license covers this MCP server; your EyalSec account is governed by the [EyalSec terms](https://eyalsec.com/legal/terms).
